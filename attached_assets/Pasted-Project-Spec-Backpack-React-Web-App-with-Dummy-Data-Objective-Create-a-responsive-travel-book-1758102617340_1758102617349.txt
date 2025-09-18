@@ -1,0 +1,108 @@
+Project Spec: Backpack React Web App (with Dummy Data)
+🎯 Objective
+
+Create a responsive travel booking dashboard using React and Skyscanner’s Backpack React library. The app will use only dummy data to simulate flights, hotels, and rental cars, and demonstrate how Backpack’s design system can be integrated into a React app.
+
+🖥️ Tech Stack
+
+Frontend Framework: React (CRA / Vite)
+
+UI Library: Backpack React Components (buttons, cards, headings, text)
+
+Design System: BpkTokens for consistent spacing, typography, and colors
+
+Styling: CSS Flex/Grid or inline Backpack styles
+
+Dev Environment: Node.js, npm
+
+🎨 UI / UX Requirements
+1. Header Section
+
+BpkHeading (h1): “Backpack Travel Demo”
+
+BpkText: “Plan your trip with Skyscanner’s design system”
+
+Style: Centered, with padding and Backpack’s primary background color
+
+2. Main Dashboard Section
+
+This should contain multiple reusable cards (BpkCard), structured in a responsive grid. Each card represents one type of booking.
+
+Flights Card ✈️
+
+Title: BpkHeading h2 → “Flights to Paris”
+
+Description: BpkText → “Round trip from NYC · Starting at $450”
+
+CTA Button: BpkButton → “Book Flight”
+
+Action: On click, alert → “Flight booked!”
+
+Hotels Card 🏨
+
+Title: “Hotels in Paris”
+
+Description: “5-star hotels · From $120/night”
+
+CTA Button: “Reserve Hotel”
+
+Action: On click, alert → “Hotel reserved!”
+
+Car Rentals Card 🚗
+
+Title: “Car Rentals”
+
+Description: “Compact · From $35/day”
+
+CTA Button: “Rent Car”
+
+Action: On click, alert → “Car rented!”
+
+Activities Card (Optional) 🎡
+
+Title: “Things To Do”
+
+Description: “Louvre, Eiffel Tower, Seine Cruise”
+
+CTA Button: “Add Activity”
+
+Action: On click, alert → “Activity added!”
+
+3. Sidebar (Optional for Stretch)
+
+A vertical navigation with dummy links (e.g., Dashboard, My Trips, Settings).
+
+Can use simple Backpack buttons stacked vertically.
+
+4. Footer Section
+
+BpkText: “© 2025 Backpack Demo App · Dummy Data Only”
+
+Styled with muted text tokens.
+
+⚡ Functionality Requirements
+
+Reusable Component: Create a <TravelCard /> component that accepts props like:
+
+<TravelCard 
+  title="Flights to Paris" 
+  description="Round trip from NYC · Starting at $450" 
+  buttonText="Book Flight" 
+  onClick={() => alert("Flight booked!")} 
+/>
+
+
+Dummy Data Array: Store all card info in an array and map over it to render multiple cards dynamically. Example:
+
+const travelData = [
+  { type: "flight", title: "Flights to Paris", description: "Round trip from NYC · Starting at $450", buttonText: "Book Flight" },
+  { type: "hotel", title: "Hotels in Paris", description: "5-star hotels · From $120/night", buttonText: "Reserve Hotel" },
+  { type: "car", title: "Car Rentals", description: "Compact · From $35/day", buttonText: "Rent Car" },
+];
+
+
+Responsive Layout:
+
+Desktop → 3-column grid
+
+Mobile → stacked cards
